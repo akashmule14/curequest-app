@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: hsl(211, 82%, 76%); /* Light blue */
+}
+
+
+/* Container layout */
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #1a3c6e;
+  margin-bottom: 20px;
+}
+
+/* Card styling */
+.card {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+button {
+  padding: 10px 16px;
+  margin: 10px 10px 0 0;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.book-btn {
+  background-color: #007acc;
+  color: white;
+}
+
+.book-btn:hover {
+  background-color: #005fa3;
+}
+
+.profile-btn {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.profile-btn:hover {
+  background-color: #dcdcdc;
+}
+
+/* Form inputs */
+input, select {
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Form layout */
+form div {
+  margin-bottom: 20px;
+}
+
+/* Lists */
+ul {
+  padding-left: 20px;
+}
+
+ul li {
+  margin-bottom: 10px;
+}
+
+/* Navigation bar */
+nav {
+  background-color: #cce6ff;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #1a3c6e;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}

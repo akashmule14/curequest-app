@@ -1,0 +1,346 @@
+/* === GLOBAL STYLES === */
+body {
+  margin: 0;
+  font-family: 'Quicksand', sans-serif;
+  background-color: #a2cdfa;
+}
+
+h1, h2, h3, nav, .tagline {
+  font-family: 'Quicksand', sans-serif;
+}
+
+p, input, button, label {
+  font-family: 'Roboto', sans-serif;
+}
+
+
+/* === NAVBAR === */
+.navbar {
+  background-color: #cce6ff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar-left{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar-logo {
+  height: 32px;
+  width: auto;
+  display: inline-block;
+}
+
+
+.brand-name {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #0d47a1;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 30px;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #1a3c6e;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+.navbar-links a:hover {
+  text-decoration: underline;
+  color: #005fa3;
+}
+
+
+/* === HOME LAYOUT === */
+.home-wrapper {
+  display: flex;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  padding-right: 200px;
+}
+
+.home-content {
+  flex: 1;
+  padding: 40px;
+  z-index: 2;
+  position: relative;
+}
+
+.home-image {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-image: url('/src/assets/curequest-bg.png');
+  background-size: 120%;
+  background-position: center 5%;
+  background-repeat: no-repeat;
+  opacity: 0.3;
+  z-index: 1;
+}
+
+
+/* === TAGLINE === */
+.tagline {
+  text-align: center;
+  font-weight: bold;
+  font-size: 2rem;
+  color: #0d47a1;
+  margin-top: 40px;
+  margin-bottom: 10px;
+  background: none;
+}
+
+
+/* === DOCTOR CARD === */
+.card,
+.doctor-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: rgba(211, 247, 253, 0.791);
+  padding: 20px 30px;
+  margin-bottom: 20px;
+  border-radius: 24px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 800px;
+  transition: transform 0.2s ease;
+}
+
+.doctor-card:hover {
+  transform: scale(1.02);
+}
+
+.doctor-details {
+  flex: 1;
+  padding-right: 30px;
+}
+
+.doctor-details h2 {
+  margin-top: 0;
+  color: #0d47a1;
+  font-size: 2.5rem;
+}
+
+.doctor-details p {
+  margin: 6px 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+.doctor-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 160px;
+}
+
+
+
+/* === BUTTONS === */
+button {
+  padding: 10px 16px;
+  margin: 10px 10px 0 0;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.book-btn {
+  background-color: #007acc;
+  color: white;
+}
+
+.book-btn:hover {
+  background-color: #005fa3;
+}
+
+.profile-btn {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.profile-btn:hover {
+  background-color: #dcdcdc;
+}
+
+
+/* === FORM INPUTS === */
+input {
+  padding: 6px 8px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 140px;
+  font-size: 1rem;
+}
+
+form div {
+  margin-bottom: 20px;
+}
+
+
+/* === LISTS === */
+ul {
+  padding-left: 20px;
+}
+
+ul li {
+  margin-bottom: 10px;
+}
+
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .home-wrapper {
+    flex-direction: column;
+    padding-right: 0;
+  }
+
+  .home-image {
+    width: 100%;
+    height: 200px;
+    position: relative;
+    filter: blur(2px);
+  }
+
+  .home-content {
+    padding: 20px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+  }
+
+  .logo-container {
+    justify-content: center;
+    margin-bottom: 10px;
+  }
+
+  .navbar-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  button {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  input {
+    width: 100%;
+  }
+
+  .doctor-card {
+    width: 100%;
+  }
+}
+/* === LOGIN PAGE CLEANUP === */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  background-color: #e6f2ff; 
+}
+
+.card {
+  background-color: white;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  box-sizing: border-box;
+}
+
+.card h2 {
+  margin-bottom: 24px;
+  font-size: 1.6rem;
+  color: #0d47a1;
+  text-align: center;
+}
+
+.card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.card label {
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #1a3c6e;
+}
+
+.card input {
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.book-btn {
+  padding: 12px;
+  background-color: #007acc;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.book-btn:hover {
+  background-color: #005fa3;
+}
+.book-btn:active {
+  transform: scale(0.98);
+}
+
+.search-form {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+  align-items: center;
+}
+
+.search-form input {
+  width: 300px;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.search-form button {
+  padding: 15px 30px;
+  font-size: 1rem;
+}
